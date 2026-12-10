@@ -27,7 +27,7 @@ CREATE TABLE animals (
     id SERIAL PRIMARY KEY,
     nickname TEXT NOT NULL CHECK (length(nickname) >= 2),
     species TEXT NOT NULL,
-    sex TEXT NOT NULL CHECK (sex IN ('М', 'Ж', 'Не указан')),
+    sex TEXT NOT NULL CHECK (sex IN ('М', 'Ж', 'не указан')),
     main_color TEXT NOT NULL CHECK (main_color IN (
         'чёрный', 'белый', 'серый', 'рыжий', 'коричневый', 'пятнистый', 'разноцветный', 'другое'
     )),
